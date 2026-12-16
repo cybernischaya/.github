@@ -1,3 +1,5 @@
+<img src="hariom.jpg" alt="Hariom, head and shoulders photograph on a white background" width="160">
+
 # Hariom
 
 **Student | Developer | Creator**
