@@ -31,8 +31,9 @@ A one-page website for the Thakur Sri Radha Krishna Mandir in Sonadih No. 1, Bal
 
 ### Mechanical fabrication projects
 
-- Fabrication of Mechanically Operated Sprayer
-- Fabrication of Drum Handling Trolley
+**Fabrication of Drum Handling Trolley** - a drum trolley that can also move on stairs, fabricated as a diploma project.
+
+**Fabrication of Mechanically Operated Sprayer** - a push-along field sprayer operated by a chain-crank mechanism off the wheel. Pushing it turns the rim, which drives a crank-rocker mechanism that moves the handle up and down, pumping water out so it sprays across the field.
 
 ## Skills
 
