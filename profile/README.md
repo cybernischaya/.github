@@ -35,6 +35,8 @@ A one-page website for the Thakur Sri Radha Krishna Mandir in Sonadih No. 1, Bal
 
 **Fabrication of Mechanically Operated Sprayer** - a push-along field sprayer operated by a chain-crank mechanism off the wheel. Pushing it turns the rim, which drives a crank-rocker mechanism that moves the handle up and down, pumping water out so it sprays across the field.
 
+<img src="sprayer.jpg" alt="A blue push-along field sprayer with a wheel-driven chain-crank mechanism, a blue tank and a spray hose, with the project team standing behind it" width="720">
+
 ## Skills
 
 - HTML and CSS for static websites, published with GitHub Pages
